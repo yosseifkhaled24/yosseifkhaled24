@@ -45,3 +45,43 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 🏥 Clinic Management System
+A web-based clinic management system for managing doctors, services, appointments, and patient reviews.
+
+**Tech Stack:** PHP · Laravel · MySQL · REST API
+
+### 🎓 Academic Track Recommendation Platform
+An academic platform designed to evaluate students' skills and recommend suitable academic tracks.
+
+**Tech Stack:** Laravel 12 · PHP · MySQL · Laravel Sanctum
+
+### 🛍️ E-commerce Website
+An online shopping website with product browsing and e-commerce functionality.
+
+**Tech Stack:** HTML · CSS · JavaScript
+
+---
+
+<h2 align="center">🤝 Connect With Me</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/yosseif-khaled-007a68303/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.youtube.com/@DevYoussef-k6q">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+  <a href="mailto:yosseifkhaled8@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Always Learning • Always Building • Always Improving 🚀</i>
+</p>
+
