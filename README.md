@@ -1,24 +1,34 @@
 
 <!-- ================= HEADER ================= -->
 
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6C3CE9,100:00C9D8&height=220&section=header&text=Youssef%20Khaled&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%7C%20PHP%20%26%20Laravel&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+<h1>
+  <span style="color:#7C3AED;">Youssef</span>
+  Khaled 👋
+</h1>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00C9D8&center=true&vCenter=true&width=600&lines=Backend+Developer;PHP+%7C+Laravel+%7C+MySQL;Building+RESTful+APIs;Turning+Ideas+Into+Applications" alt="Typing SVG" />
-</a>
+<h3>💻 Backend Developer | PHP & Laravel</h3>
 
 <p>
-<a href="https://github.com/yosseifkhaled24">
-<img src="https://komarev.com/ghpvc/?username=yosseifkhaled24&label=Profile%20Views&color=6C3CE9&style=for-the-badge" />
-</a>
-<a href="https://github.com/yosseifkhaled24?tab=followers">
-<img src="https://img.shields.io/github/followers/yosseifkhaled24?label=Followers&style=for-the-badge&color=00C9D8" />
-</a>
+  Building Scalable Web Applications & RESTful APIs
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
+
+<p>
+  <a href="https://github.com/yosseifkhaled24">
+    <img src="https://komarev.com/ghpvc/?username=yosseifkhaled24&style=flat-square&color=7C3AED&label=PROFILE+VIEWS"/>
+  </a>
 </p>
 
 </div>
+
 
 ---
 
